@@ -9,7 +9,7 @@ document.querySelectorAll('.screenshot-gallery').forEach((gallery) => {
     const showImage = (index) => {
         currentIndex = (index + images.length) % images.length;
         image.src = images[currentIndex];
-        image.alt = `${title}游戏截图 ${currentIndex + 1}/${images.length}`;
+        image.alt = `${title} screenshot ${currentIndex + 1}/${images.length}`;
     };
 
     nextButton.addEventListener('click', () => showImage(currentIndex + 1));

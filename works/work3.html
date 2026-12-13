@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>二重奏·福音战争之记忆</title>
+    <title>A Duet: Memories of the Gospel War</title>
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/backgrounds.css">
     <link rel="stylesheet" href="../assets/css/screenshot-gallery.css">
@@ -15,57 +15,57 @@
     <nav id="site-nav"></nav>
 
     <main class="content-panel">
-        <h1>二重奏·福音战争之记忆</h1>
+        <h1>A Duet: Memories of the Gospel War</h1>
 
-        <p>这是 SM5350 (Game Design Fundamentals) 这门课的作业3！</p>
-        <p>作业要求：</p>
-        <p>已知有四个不同的扑克牌类游戏，它们的名字分别是：GOSP, Memory, War, Duo。</p>
-        <p>它们的玩法设计上各有各的缺陷。学生需要在它们中选择一个，进行规则上的改编，让它变得更有趣。</p>
+        <p>This is Assignment 3 for SM5350 (Game Design Fundamentals)!</p>
+        <p>Assignment:</p>
+        <p>There are four different card games: GOSP, Memory, War, and Duo.</p>
+        <p>Each has flaws in its gameplay design. Students must choose one and modify its rules to make it more interesting.</p>
 
-        <h3>设计思路</h3>
-        <p>我先考察了原先的四个游戏的缺陷在什么地方，然后我发现，它们之所以不好玩，大多是因为元素太单一。</p>
-        <p>例如，有的游戏纯粹依赖随机性，有的游戏只是考察玩家的记忆力，有的游戏则可以用单一的策略来应对，导致每局体验很重复。</p>
-        <p>既然如此，我为什么不干脆把这四个游戏全融合到一起呢？这样就解决了元素单一的问题了！</p>
-        <p>于是，我把它们的名字（Duo, Memory, GOSP, War）融合到了一起，给我的游戏起名为：</p>
+        <h3>Design Rationale</h3>
+        <p>I first looked at the flaws in the four original games and realized that they were mostly unfun because their mechanics were too limited.</p>
+        <p>For example, some relied purely on randomness, some only tested players' memory, and others could be countered with a single strategy, making every game feel repetitive.</p>
+        <p>So why not combine all four games? That would solve the problem of having too few gameplay elements!</p>
+        <p>I combined their names (Duo, Memory, GOSP, War) to come up with the title:</p>
         <h4>The Duet: Memories of the Gospel War!</h4>
-        <p>在玩法设计上，此游戏也融合了原先的四个游戏的特性：</p>
-            <li>在一定程度上依赖随机性；</li>
-            <li>考察了玩家的记忆力；</li>
-            <li>需要与敌方玩家互相隐瞒和欺诈；</li>
-            <li>拥有“特殊牌”这一机制。</li>
+        <p>The gameplay also combines features from the original four games:</p>
+            <li>It relies on randomness to some extent;</li>
+            <li>It tests players' memory;</li>
+            <li>Players must conceal information from and bluff their opponents;</li>
+            <li>It includes a “special card” mechanic.</li>
 
-        <h3>游戏截图</h3>
-        <section class="screenshot-gallery" aria-label="二重奏·福音战争之记忆游戏截图"
-            data-title="二重奏·福音战争之记忆"
+        <h3>Screenshots</h3>
+        <section class="screenshot-gallery" aria-label="A Duet: Memories of the Gospel War screenshots"
+            data-title="A Duet: Memories of the Gospel War"
             data-images="../assets/img/screenshots/3-1.jpg|../assets/img/screenshots/3-2.jpg|../assets/img/screenshots/3-3.jpg">
-            <button class="screenshot-gallery__control screenshot-gallery__control--next" type="button" aria-label="下一张截图">←</button>
-            <img class="screenshot-gallery__image" src="../assets/img/screenshots/3-1.jpg" alt="二重奏·福音战争之记忆游戏截图 1/3">
-            <button class="screenshot-gallery__control screenshot-gallery__control--previous" type="button" aria-label="上一张截图">→</button>
+            <button class="screenshot-gallery__control screenshot-gallery__control--next" type="button" aria-label="Next screenshot">←</button>
+            <img class="screenshot-gallery__image" src="../assets/img/screenshots/3-1.jpg" alt="A Duet: Memories of the Gospel War screenshot 1/3">
+            <button class="screenshot-gallery__control screenshot-gallery__control--previous" type="button" aria-label="Previous screenshot">→</button>
         </section>
 
-        <h3>游戏规则</h3>
-        两名玩家被随机分配到红方或黑方。红方使用红桃牌和方块牌，黑方使用梅花牌和黑桃牌。
-        <h4>每回合流程</h4>
-            <li>抽牌：第一回合开始时，双方各抽6张牌；其余回合开始时，双方各抽3张牌。</li>
-            <li>部署：将手牌中的卡牌移动至前线区。</li>
-            <li>选择战术：在手牌中选择两张牌作为战术卡。</li>
-            <li>交战：最终战力是前线卡牌的点数与战术卡点数的乘积。</li>
-        <h4>胜利条件</h4>
-        <p>敌方的前线区无牌。</p>
-        <h4>特殊牌能力</h4>
-            <li>K：正面朝上时，己方的K每击败一张敌方卡牌，己方都能在下回合多抽一张牌。</li>
-            <li>Q：正面朝上入场时，敌方前线区的所有卡牌立即被翻开。</li>
-            <li>J：正面朝上时，己方前线区相邻的卡牌被视为点数+1。</li>
-            <li>Joker：点数=0。被击败时，击败它的牌和Joker自身进入弃牌堆，其余前线牌各自全部回到手牌区。然后，双方可以重新部署任意张手牌入场。</li>
+        <h3>Rules</h3>
+        Two players are randomly assigned to the red or black side. Red uses Hearts and Diamonds; black uses Clubs and Spades.
+        <h4>Turn Sequence</h4>
+            <li>Draw: At the start of the first round, each player draws 6 cards. At the start of each later round, each draws 3.</li>
+            <li>Deploy: Move cards from your hand to the frontline.</li>
+            <li>Choose tactics: Select two cards from your hand as tactic cards.</li>
+            <li>Battle: Final combat strength is the product of the point values of the frontline cards and tactic cards.</li>
+        <h4>Winning Condition</h4>
+        <p>Have no cards left in the opponent's frontline.</p>
+        <h4>Special Card Abilities</h4>
+            <li>K: While face up, each time one of your Ks defeats an opponent's card, you draw one extra card on your next turn.</li>
+            <li>Q: When played face up, it immediately reveals all cards in the opponent's frontline.</li>
+            <li>J: While face up, adjacent cards in your frontline count as having +1 point.</li>
+            <li>Joker: Worth 0 points. When defeated, both the card that defeated it and the Joker go to the discard pile, while all other frontline cards return to their owners' hands. Then both players may redeploy any number of cards from their hands.</li>
 
-        <p>（完）</p>
+        <p>(End)</p>
         <p>&nbsp;</p>
         <p style="color: white;">icu3pspk6v</p>
         <p>&nbsp;</p>
     </main>
 
     <footer>
-        <p> &copy; 2026 赛博炼金术师</p>
+        <p> &copy; 2026 Cyber Alchemist</p>
     </footer>
 </body>
 </html>
